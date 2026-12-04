@@ -1,0 +1,29 @@
+﻿# Virtual environment
+.venv/
+venv/
+
+# API credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# Database files
+*.duckdb
+*.duckdb.wal
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Application backups
+app_backup.py
+
