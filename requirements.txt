@@ -36,6 +36,7 @@ langsmith==0.16.2
 MarkupSafe==3.0.4
 narwhals==2.29.0
 numpy==2.5.5
+ollama==0.6.5
 openai==3.60.0
 orjson==3.13.0
 ormsgpack==1.13.1
